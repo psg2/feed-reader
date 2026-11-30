@@ -15,7 +15,7 @@
 		"@feedreader/api": "workspace:*",
 		"@orpc/contract": "^1.16.4",
 		"@orpc/tanstack-query": "^1.16.4",
-		"@tanstack/react-query": "^5.108.1"
+		"@tanstack/react-query": "^5.108.4"
 	},
 	"devDependencies": {
 		"@feedreader/tsconfig": "workspace:*",
