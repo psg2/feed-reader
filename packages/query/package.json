@@ -13,9 +13,9 @@
 	},
 	"dependencies": {
 		"@feedreader/api": "workspace:*",
-		"@orpc/contract": "^1.16.4",
-		"@orpc/tanstack-query": "^1.16.4",
-		"@tanstack/react-query": "^5.108.1"
+		"@orpc/contract": "^1.16.5",
+		"@orpc/tanstack-query": "^1.16.5",
+		"@tanstack/react-query": "^5.108.4"
 	},
 	"devDependencies": {
 		"@feedreader/tsconfig": "workspace:*",
