@@ -89,7 +89,7 @@
 		"@vitest/coverage-v8": "^5.1.1",
 		"dotenv-cli": "^11.1.0",
 		"happy-dom": "^21.0.4",
-		"knip": "^6.47.0",
+		"knip": "^6.48.0",
 		"portless": "^0.18.1",
 		"postgres": "^4.1.1",
 		"tailwindcss": "^4.3.5",
