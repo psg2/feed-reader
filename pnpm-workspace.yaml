@@ -4,7 +4,7 @@ packages:
   - "tooling/*"
 
 overrides:
-  "@better-auth/core": "1.7.27"
+  "@better-auth/core": "1.7.28"
   "@better-auth/utils": "0.5.1"
   "react": "19.3.1"
   "react-dom": "19.3.1"
@@ -13,6 +13,9 @@ overrides:
   # GHSA-qx66-fv34-fjm8: better-auth's optional peer otherwise keeps a
   # vulnerable copy for @feedreader/db.
   "@tanstack/react-start": "^1.168.60"
+  # GHSA-rj75-hqrm-r3gf: @tailwindcss/typography 0.5.20 pins 6.0.10 exactly.
+  # Drop once a typography release depends on >=6.1.5.
+  "@tailwindcss/typography>postcss-selector-parser": "6.1.5"
 
 # @axiomhq/logging 0.4.1 still declares peer @axiomhq/js ^1. Its
 # AxiomJSTransport only calls ingest() and flush(), which v2 kept; v2 broke
@@ -40,3 +43,5 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   # Our own package (psg2/env-sync); no waiting period for its releases.
   - "@psg2/env-sync"
+  # security: GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, SNYK-JS-CROSSSPAWN-23184491 (via @vercel/functions), remove after 2026-12-06
+  - "cross-spawn@7.1.2"
