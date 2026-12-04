@@ -43,5 +43,5 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   # Our own package (psg2/env-sync); no waiting period for its releases.
   - "@psg2/env-sync"
-  # security: GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh (via @vercel/functions), remove after 2026-12-05
-  - "cross-spawn@7.1.0"
+  # security: GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, SNYK-JS-CROSSSPAWN-23184491 (via @vercel/functions), remove after 2026-12-06
+  - "cross-spawn@7.1.2"
