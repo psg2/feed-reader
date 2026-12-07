@@ -95,7 +95,7 @@ importers:
         version: 1.16.6(@opentelemetry/api@1.9.1)(@orpc/contract@1.16.6(@opentelemetry/api@1.9.1))(@orpc/server@1.16.6(@opentelemetry/api@1.9.1)(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0))(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0)(zod@4.6.7)
       '@posthog/mcp':
         specifier: 1.8.2
-        version: 1.8.2(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.2.0(@opentelemetry/api@1.9.1))
+        version: 1.8.2(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.2.1(@opentelemetry/api@1.9.1))
       '@sentry/tanstackstart-react':
         specifier: ^11.19.0
         version: 11.19.0(react@19.3.1)
@@ -151,8 +151,8 @@ importers:
         specifier: ^1.455.4
         version: 1.455.4(@types/react@19.3.3)(react@19.3.1)
       posthog-node:
-        specifier: 6.2.0
-        version: 6.2.0(@opentelemetry/api@1.9.1)
+        specifier: 6.2.1
+        version: 6.2.1(@opentelemetry/api@1.9.1)
       radix-ui:
         specifier: ^1.8.1
         version: 1.8.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2064,6 +2064,9 @@ packages:
   '@posthog/core@1.69.2':
     resolution: {integrity: sha512-toMfPKklwLW+a4ZY3/EzM3GNMVXmk2ylGb8NPJXRH4igXMoI8wgNL2jqXOiglWAXqFBLZGYFN1oQx6LVmUTxTg==}
 
+  '@posthog/core@1.69.4':
+    resolution: {integrity: sha512-WxsB74lUt/JMK1fi6pPmVwvs/SWTI7jZiaMD0sc2f8b89okEiGgxQ1eVPGl4g7ntB0/UZc+XKnu7nIqCx/zraA==}
+
   '@posthog/mcp@1.8.2':
     resolution: {integrity: sha512-b54s8FR4dFzATgZU6B+19uMmVX5hO4yuc7DaeDJn+iFwm/3KpXbeG6yT4rIRdJPBopxI6XZO6p+ZmuNCepV+EA==}
     engines: {node: ^20.20.0 || >=22.22.0}
@@ -2082,6 +2085,9 @@ packages:
 
   '@posthog/types@1.427.2':
     resolution: {integrity: sha512-86GJtdFt7zkk6tDpCFKfxyTtuXyLpiWPmTn5nlLDGlxGeky4s4l2fiWSRvYi6Lfn5MRrjiHE24RgKR4A75K+xA==}
+
+  '@posthog/types@1.428.0':
+    resolution: {integrity: sha512-L/sVni5NqCy1bgXvHPQo5bQiTRY5OHMxKU2m4dN8GyrjoHn1+c/zpQXauS7kBhVjVgr4F6kHfBTx3WKSnQnfrQ==}
 
   '@psg2/env-sync@1.2.4':
     resolution: {integrity: sha512-9YOV7f7zsvRBgK+/m+fpApqqvDP8FaYSOQF0V4kOOPdb8BVwykrls7Kw+uSMcW5ZY6GKVbsnBscgL1e7RC7pkQ==}
@@ -5360,8 +5366,8 @@ packages:
       react:
         optional: true
 
-  posthog-node@6.2.0:
-    resolution: {integrity: sha512-JCmtC5Uejbn47gNQqbyNx2YDueLMnsAQ/CIvUaHqghkmOSXGdy4OaQSSUv1Yx7hRZvKDmTKjGwAM+rdMLQ4qjw==}
+  posthog-node@6.2.1:
+    resolution: {integrity: sha512-0DjMZjO+yARJLjtCJHwVxxRBIH/v3DTU2ae98KfuJnsswZxsh2m5FNuBgrCnw/UiHHG5owSJMrkbBCw19s3zdw==}
     engines: {node: ^20.20.0 || >=22.22.0}
     peerDependencies:
       '@opentelemetry/api': ^1.2.0
@@ -7605,10 +7611,14 @@ snapshots:
     dependencies:
       '@posthog/types': 1.427.1
 
-  '@posthog/mcp@1.8.2(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.2.0(@opentelemetry/api@1.9.1))':
+  '@posthog/core@1.69.4':
+    dependencies:
+      '@posthog/types': 1.428.0
+
+  '@posthog/mcp@1.8.2(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.2.1(@opentelemetry/api@1.9.1))':
     dependencies:
       '@posthog/core': 1.69.2
-      posthog-node: 6.2.0(@opentelemetry/api@1.9.1)
+      posthog-node: 6.2.1(@opentelemetry/api@1.9.1)
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.1(supports-color@7.2.0)(zod@4.6.7)
       '@modelcontextprotocol/server': 2.4.0
@@ -7616,6 +7626,8 @@ snapshots:
   '@posthog/types@1.427.1': {}
 
   '@posthog/types@1.427.2': {}
+
+  '@posthog/types@1.428.0': {}
 
   '@psg2/env-sync@1.2.4':
     dependencies:
@@ -10876,9 +10888,9 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  posthog-node@6.2.0(@opentelemetry/api@1.9.1):
+  posthog-node@6.2.1(@opentelemetry/api@1.9.1):
     dependencies:
-      '@posthog/core': 1.69.2
+      '@posthog/core': 1.69.4
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
 
