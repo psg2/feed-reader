@@ -4,7 +4,7 @@ packages:
   - "tooling/*"
 
 overrides:
-  "@better-auth/core": "1.7.28"
+  "@better-auth/core": "1.7.29"
   "@better-auth/utils": "0.5.1"
   "react": "19.3.1"
   "react-dom": "19.3.1"
@@ -43,5 +43,3 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   # Our own package (psg2/env-sync); no waiting period for its releases.
   - "@psg2/env-sync"
-  # security: GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, SNYK-JS-CROSSSPAWN-23184491 (via @vercel/functions), remove after 2026-12-06
-  - "cross-spawn@7.1.2"
