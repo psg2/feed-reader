@@ -94,8 +94,8 @@ importers:
         specifier: ^1.17.2
         version: 1.17.3(@opentelemetry/api@1.9.1)(@orpc/contract@1.17.3(@opentelemetry/api@1.9.1))(@orpc/server@1.17.3(@opentelemetry/api@1.9.1)(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0))(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0)(zod@4.6.7)
       '@posthog/mcp':
-        specifier: 1.12.0
-        version: 1.12.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.5.0(@opentelemetry/api@1.9.1))
+        specifier: 1.14.0
+        version: 1.14.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.5.0(@opentelemetry/api@1.9.1))
       '@sentry/tanstackstart-react':
         specifier: ^11.23.0
         version: 11.23.0(react@19.3.1)
@@ -2064,8 +2064,11 @@ packages:
   '@posthog/core@1.71.2':
     resolution: {integrity: sha512-qZeZj+pPRaYHO658yASl+ZkgrPWEXf7OqbIxY0wA4T1eF9b/dq7Q1+d8+KH9mIlHnnMhWOQ7tlFzch3doscMHQ==}
 
-  '@posthog/mcp@1.12.0':
-    resolution: {integrity: sha512-iTNl3Gz3LLcIqIPHh2DUQBd4xnY0g9tzlm7tPBIUVTWk1Pz+VIA8VT+LdEwZ3oyL4FE3O2i3b5X5E24SrOXEqA==}
+  '@posthog/core@1.71.5':
+    resolution: {integrity: sha512-Pb4naVWUO6EwdlB1PkBp0sQxQVCTFPCYD1uHIktlIOWbsiwxz85KyHjrGMaj80evf6H4dC7IJXXMQMXi0jInSQ==}
+
+  '@posthog/mcp@1.14.0':
+    resolution: {integrity: sha512-oWWuDsF8g6rjmEJ1Y2p7kzzPfRY7SHZ2Zc3JPT48wyoOMs7ipwKDOVuuC8dbtqQhDKq1uPfsUN4FRKG6U1KXxA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': '>=1.26.0'
@@ -7615,9 +7618,13 @@ snapshots:
     dependencies:
       '@posthog/types': 1.428.1
 
-  '@posthog/mcp@1.12.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.5.0(@opentelemetry/api@1.9.1))':
+  '@posthog/core@1.71.5':
     dependencies:
-      '@posthog/core': 1.71.2
+      '@posthog/types': 1.428.1
+
+  '@posthog/mcp@1.14.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.4.0)(posthog-node@6.5.0(@opentelemetry/api@1.9.1))':
+    dependencies:
+      '@posthog/core': 1.71.5
       posthog-node: 6.5.0(@opentelemetry/api@1.9.1)
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.1(supports-color@7.2.0)(zod@4.6.7)
