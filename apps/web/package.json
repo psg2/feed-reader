@@ -47,7 +47,7 @@
 		"@tanstack/react-router": "^1.171.0",
 		"@tanstack/react-router-ssr-query": "^1.167.3",
 		"@tanstack/react-start": "^1.170.1",
-		"@vercel/functions": "^3.12.1",
+		"@vercel/functions": "^3.12.2",
 		"better-auth": "1.7.30",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
