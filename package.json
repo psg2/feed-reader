@@ -47,7 +47,7 @@
 		"@shadcn/lint": "^0.2.5",
 		"oxfmt": "^0.82.0",
 		"oxlint": "^1.97.0",
-		"playwright-core": "^1.65.2",
+		"playwright-core": "^1.66.0",
 		"sharp": "^0.35.6",
 		"turbo": "^2.11.14"
 	},
