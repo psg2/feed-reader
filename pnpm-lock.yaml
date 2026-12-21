@@ -94,8 +94,8 @@ importers:
         specifier: ^1.17.2
         version: 1.17.3(@opentelemetry/api@1.9.1)(@orpc/contract@1.17.3(@opentelemetry/api@1.9.1))(@orpc/server@1.17.3(@opentelemetry/api@1.9.1)(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0))(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0)(zod@4.6.7)
       '@posthog/mcp':
-        specifier: 1.15.0
-        version: 1.15.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.9.0(@opentelemetry/api@1.9.1))
+        specifier: 1.15.1
+        version: 1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.9.0(@opentelemetry/api@1.9.1))
       '@sentry/tanstackstart-react':
         specifier: ^11.26.0
         version: 11.26.0(react@19.3.1)
@@ -2068,8 +2068,11 @@ packages:
   '@posthog/core@1.73.0':
     resolution: {integrity: sha512-6yTdmJndp9E5xWzjOeuLErAFlxvEdQQGwgnmXcZKx/lAwrULKVYNLYGmVtYU1oaCQystfnP92lUdxHDANlQc0A==}
 
-  '@posthog/mcp@1.15.0':
-    resolution: {integrity: sha512-7mU902sr+wzWs8x7EYAX0jpslBMJlDNOdFBy11iGJUF0dvt99Ex8Zs0cJrp64IC0ZgRBQU8jdDQaTvGBUYXTPg==}
+  '@posthog/core@1.73.1':
+    resolution: {integrity: sha512-H2R8nVswSH2SJtWgKKcrbM8uCxTSd5TazfFeydvP2FhEqCUquB0eJ/YJRFvPFi9K3YRiRPvxuUBA+i3A+2xICg==}
+
+  '@posthog/mcp@1.15.1':
+    resolution: {integrity: sha512-Cz7yrkUf6/sP/ATOzDN3fVTDtew1WXBFn4/vlFxgtDCuXxS9ERT9ScsGKWq6P511RynOUsxUJL4lF61lAo2wAA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': '>=1.26.0'
@@ -4787,9 +4790,6 @@ packages:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
 
-  get-tsconfig@4.14.3:
-    resolution: {integrity: sha512-++QEw4DIY7WGoukz+/+A/8dGYPT9l9yIadnmSgZ8Rjr3YVSVDipQSO9CdnJo9ePqFqUUqh+wk9uIaoiAwsiPkA==}
-
   get-tsconfig@4.14.6:
     resolution: {integrity: sha512-rAoS+bjL3OtXp9TsB5FQZc3qPh01/82Ymqn1/VQUvtp5f+rKIfxyKLm9ZcT5/lj5j1VAndqJUzMdxjjXe7GC+A==}
 
@@ -6788,7 +6788,7 @@ snapshots:
   '@esbuild-kit/esm-loader@2.6.5':
     dependencies:
       '@esbuild-kit/core-utils': 3.3.2
-      get-tsconfig: 4.14.3
+      get-tsconfig: 4.14.6
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -7785,9 +7785,13 @@ snapshots:
     dependencies:
       '@posthog/types': 1.428.1
 
-  '@posthog/mcp@1.15.0(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.9.0(@opentelemetry/api@1.9.1))':
+  '@posthog/core@1.73.1':
     dependencies:
-      '@posthog/core': 1.73.0
+      '@posthog/types': 1.428.2
+
+  '@posthog/mcp@1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.9.0(@opentelemetry/api@1.9.1))':
+    dependencies:
+      '@posthog/core': 1.73.1
       posthog-node: 6.9.0(@opentelemetry/api@1.9.1)
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.1(supports-color@7.2.0)(zod@4.6.7)
@@ -10417,10 +10421,6 @@ snapshots:
     dependencies:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
-
-  get-tsconfig@4.14.3:
-    dependencies:
-      resolve-pkg-maps: 1.0.0
 
   get-tsconfig@4.14.6:
     dependencies:
