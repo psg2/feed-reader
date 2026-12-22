@@ -43,10 +43,10 @@
 		"outdated": "npx taze -r"
 	},
 	"devDependencies": {
-		"@psg2/env-sync": "^1.2.4",
+		"@psg2/env-sync": "^1.2.5",
 		"@shadcn/lint": "^0.2.5",
-		"oxfmt": "^0.82.0",
-		"oxlint": "^1.97.0",
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
 		"playwright-core": "^1.66.0",
 		"sharp": "^0.35.6",
 		"turbo": "^2.11.14"
