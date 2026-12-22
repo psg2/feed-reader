@@ -99,7 +99,7 @@ export async function createAccount(sql: Sql, index: number): Promise<Account> {
 export class Seeder {
 	constructor(
 		private readonly api: APIRequestContext,
-		private readonly sql: Sql,
+		readonly sql: Sql,
 		readonly userId: string,
 	) {}
 
