@@ -11,7 +11,7 @@
 		"./types": "./src/types.ts"
 	},
 	"scripts": {
-		"db:generate": "drizzle-kit generate",
+		"db:generate": "node scripts/generate.mjs",
 		"db:migrate": "dotenv -e ../../.env -e ../../.env.docker -e ../../.env.local -- drizzle-kit migrate",
 		"db:seed": "dotenv -e ../../.env -e ../../.env.docker -e ../../.env.local -- tsx src/seed.ts",
 		"db:reset": "dotenv -e ../../.env -e ../../.env.docker -e ../../.env.local -- tsx src/reset.ts",
