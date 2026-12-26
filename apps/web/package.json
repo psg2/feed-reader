@@ -23,10 +23,10 @@
 		"clean": "rm -rf .output node_modules .cache coverage"
 	},
 	"dependencies": {
-		"@better-auth/api-key": "1.7.30",
-		"@better-auth/cimd": "1.7.30",
-		"@better-auth/core": "1.7.30",
-		"@better-auth/oauth-provider": "1.7.30",
+		"@better-auth/api-key": "1.7.31",
+		"@better-auth/cimd": "1.7.31",
+		"@better-auth/core": "1.7.31",
+		"@better-auth/oauth-provider": "1.7.31",
 		"@feedreader/api": "workspace:*",
 		"@feedreader/db": "workspace:*",
 		"@feedreader/query": "workspace:*",
@@ -46,7 +46,7 @@
 		"@tanstack/react-router-ssr-query": "^1.167.3",
 		"@tanstack/react-start": "^1.170.1",
 		"@vercel/functions": "^3.13.0",
-		"better-auth": "1.7.30",
+		"better-auth": "1.7.31",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.1.1",
