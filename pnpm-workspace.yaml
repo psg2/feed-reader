@@ -15,7 +15,7 @@ overrides:
   "@tanstack/react-start": "^1.168.60"
   # GHSA-rj75-hqrm-r3gf: @tailwindcss/typography 0.5.20 pins 6.0.10 exactly.
   # Drop once a typography release depends on >=6.1.5.
-  "@tailwindcss/typography>postcss-selector-parser": "6.1.5"
+  "@tailwindcss/typography>postcss-selector-parser": "6.1.6"
 
 allowBuilds:
   "@sentry/cli": true
