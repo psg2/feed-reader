@@ -123,7 +123,6 @@ These are recognised by `apps/web/lib/env.ts` and simply disable their feature w
 
 - **Sentry** (`VITE_PUBLIC_SENTRY_DSN`, `SENTRY_AUTH_TOKEN`, `SENTRY_ORG`, `SENTRY_PROJECT`) — error tracking and source-map upload.
 - **PostHog** (`VITE_PUBLIC_POSTHOG_KEY`, optional `VITE_PUBLIC_POSTHOG_HOST`) — analytics; events go through the `/ingest` rewrite in `vercel.json`.
-- **Axiom** (`VITE_PUBLIC_AXIOM_TOKEN`, `VITE_PUBLIC_AXIOM_DATASET`) — logging.
 - `SLOW_QUERY_MS` — log Postgres queries slower than this many milliseconds (default `200`).
 - `ALLOW_PRIVATE_FEED_HOSTS=true` — **development only**: allow subscribing to feeds on `localhost` and private-network hosts. Never set it in production; the default blocks them to prevent the server from being used to reach internal services.
 - `SKIP_ENV_VALIDATION=1` — skip schema validation at build time (CI uses it). Do not set it on Vercel.

@@ -75,8 +75,6 @@ export const env = createEnv({
 		VITE_PUBLIC_SENTRY_DSN: z.url().optional(),
 		VITE_PUBLIC_POSTHOG_KEY: z.string().min(1).optional(),
 		VITE_PUBLIC_POSTHOG_HOST: z.url().optional(),
-		VITE_PUBLIC_AXIOM_TOKEN: z.string().min(1).optional(),
-		VITE_PUBLIC_AXIOM_DATASET: z.string().min(1).optional(),
 	},
 	runtimeEnv: {
 		NODE_ENV: process.env.NODE_ENV,
@@ -102,8 +100,6 @@ export const env = createEnv({
 		VITE_PUBLIC_SENTRY_DSN: import.meta.env.VITE_PUBLIC_SENTRY_DSN,
 		VITE_PUBLIC_POSTHOG_KEY: import.meta.env.VITE_PUBLIC_POSTHOG_KEY,
 		VITE_PUBLIC_POSTHOG_HOST: import.meta.env.VITE_PUBLIC_POSTHOG_HOST,
-		VITE_PUBLIC_AXIOM_TOKEN: import.meta.env.VITE_PUBLIC_AXIOM_TOKEN,
-		VITE_PUBLIC_AXIOM_DATASET: import.meta.env.VITE_PUBLIC_AXIOM_DATASET,
 	},
 	skipValidation: !!process.env.SKIP_ENV_VALIDATION,
 	emptyStringAsUndefined: true,

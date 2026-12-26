@@ -108,7 +108,6 @@ updates:
       observability:
         patterns:
           - "@sentry/*"
-          - "@axiomhq/*"
           - "posthog-js"
         update-types:
           - "minor"

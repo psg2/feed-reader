@@ -1,7 +1,6 @@
 import { OpenAPIHandler } from "@orpc/openapi/fetch";
 import { onError } from "@orpc/server";
 import { createFileRoute } from "@tanstack/react-router";
-import { logger } from "@/lib/axiom/server";
 import { OPENAPI_PREFIX } from "@/server/lib/openapi";
 import { router } from "@/server/routes";
 
@@ -26,11 +25,9 @@ export const Route = createFileRoute("/api/v1/$")({
 						prefix: OPENAPI_PREFIX,
 						context: {},
 					});
-					await logger.flush();
 					return response ?? new Response("Not found", { status: 404 });
 				} catch (error) {
 					console.error("[oRPC/openapi Handler Error]", error);
-					await logger.flush();
 					return new Response("Internal server error", { status: 500 });
 				}
 			},

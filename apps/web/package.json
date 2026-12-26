@@ -23,8 +23,6 @@
 		"clean": "rm -rf .output node_modules .cache coverage"
 	},
 	"dependencies": {
-		"@axiomhq/js": "^2.0.0",
-		"@axiomhq/logging": "^0.4.1",
 		"@better-auth/api-key": "1.7.30",
 		"@better-auth/cimd": "1.7.30",
 		"@better-auth/core": "1.7.30",
