@@ -31,7 +31,7 @@
 		"@feedreader/db": "workspace:*",
 		"@feedreader/query": "workspace:*",
 		"@feedreader/tailwind-config": "workspace:*",
-		"@modelcontextprotocol/server": "^2.5.0",
+		"@modelcontextprotocol/server": "^2.6.0",
 		"@orpc/client": "^1.17.2",
 		"@orpc/contract": "^1.17.2",
 		"@orpc/openapi": "^1.17.2",
