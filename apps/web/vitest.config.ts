@@ -83,7 +83,6 @@ export default defineConfig({
 				"**/fixtures/**",
 				"server/routes/**", // oRPC route wiring — tested via usecases
 				"lib/sentry.ts", // external SDK wrapper
-				"lib/axiom/**", // external SDK wrapper
 			],
 		},
 	},
