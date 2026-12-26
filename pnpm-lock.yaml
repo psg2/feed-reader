@@ -67,8 +67,8 @@ importers:
         specifier: workspace:*
         version: link:../../tooling/tailwind
       '@modelcontextprotocol/server':
-        specifier: ^2.5.0
-        version: 2.5.0
+        specifier: ^2.6.0
+        version: 2.6.0
       '@orpc/client':
         specifier: ^1.17.2
         version: 1.17.3(@opentelemetry/api@1.9.1)
@@ -89,7 +89,7 @@ importers:
         version: 1.17.3(@opentelemetry/api@1.9.1)(@orpc/contract@1.17.3(@opentelemetry/api@1.9.1))(@orpc/server@1.17.3(@opentelemetry/api@1.9.1)(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0))(crossws@0.4.17(srvx@0.12.7))(ws@8.23.0)(zod@4.6.7)
       '@posthog/mcp':
         specifier: 1.15.1
-        version: 1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.10.0(@opentelemetry/api@1.9.1))
+        version: 1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.6.0)(posthog-node@6.10.0(@opentelemetry/api@1.9.1))
       '@sentry/tanstackstart-react':
         specifier: ^11.27.0
         version: 11.27.0(react@19.3.1)
@@ -1019,8 +1019,8 @@ packages:
     peerDependencies:
       solid-js: ^1.8.8
 
-  '@modelcontextprotocol/core@2.5.0':
-    resolution: {integrity: sha512-rnEcZtyZm/TLb0jmeeHpq4vRGFqUWjwx/6Jrlp3Bd41xAIDD6V27h8E+551bI6NjRIBybN74dUA5rWdKlKeD4A==}
+  '@modelcontextprotocol/core@2.6.0':
+    resolution: {integrity: sha512-FQ6rdYfD52Nn+wQCUYi+QpHNvFfiBobEcWyUYsWCo4gbmwHoaDwaTTjRQccRW7d4MtfQgdG1JlNlkGh5OzR5bA==}
     engines: {node: '>=20'}
 
   '@modelcontextprotocol/sdk@1.32.1':
@@ -1033,8 +1033,8 @@ packages:
       '@cfworker/json-schema':
         optional: true
 
-  '@modelcontextprotocol/server@2.5.0':
-    resolution: {integrity: sha512-+dFfxiExDbgLF9rvHgEHbgXUwtl2aGjHNcnPZpnlakm8CSqGj6a47tOJhHAvyk2dwiwZurvtszEtmfrfn3iI5g==}
+  '@modelcontextprotocol/server@2.6.0':
+    resolution: {integrity: sha512-pNAHpwuJ7EhB70XxG3EQOiRSe7/LMA70OaHzK38xnoUaSl/tVxTlqE2OR3fHDcwJsPyS6wNqLMlT4pvWiG7iFg==}
     engines: {node: '>=20'}
 
   '@mswjs/interceptors@0.41.9':
@@ -4762,9 +4762,6 @@ packages:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
 
-  get-tsconfig@4.14.3:
-    resolution: {integrity: sha512-++QEw4DIY7WGoukz+/+A/8dGYPT9l9yIadnmSgZ8Rjr3YVSVDipQSO9CdnJo9ePqFqUUqh+wk9uIaoiAwsiPkA==}
-
   get-tsconfig@4.14.7:
     resolution: {integrity: sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==}
 
@@ -6763,7 +6760,7 @@ snapshots:
   '@esbuild-kit/esm-loader@2.6.5':
     dependencies:
       '@esbuild-kit/core-utils': 3.3.2
-      get-tsconfig: 4.14.3
+      get-tsconfig: 4.14.7
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -7054,7 +7051,7 @@ snapshots:
       '@solid-primitives/utils': 6.4.1(solid-js@1.9.20)
       solid-js: 1.9.20
 
-  '@modelcontextprotocol/core@2.5.0':
+  '@modelcontextprotocol/core@2.6.0':
     dependencies:
       zod: 4.6.7
 
@@ -7081,9 +7078,9 @@ snapshots:
       - supports-color
     optional: true
 
-  '@modelcontextprotocol/server@2.5.0':
+  '@modelcontextprotocol/server@2.6.0':
     dependencies:
-      '@modelcontextprotocol/core': 2.5.0
+      '@modelcontextprotocol/core': 2.6.0
       '@opentelemetry/api': 1.9.1
       zod: 4.6.7
 
@@ -7760,13 +7757,13 @@ snapshots:
     dependencies:
       '@posthog/types': 1.429.0
 
-  '@posthog/mcp@1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.5.0)(posthog-node@6.10.0(@opentelemetry/api@1.9.1))':
+  '@posthog/mcp@1.15.1(@modelcontextprotocol/sdk@1.32.1(supports-color@7.2.0)(zod@4.6.7))(@modelcontextprotocol/server@2.6.0)(posthog-node@6.10.0(@opentelemetry/api@1.9.1))':
     dependencies:
       '@posthog/core': 1.73.3
       posthog-node: 6.10.0(@opentelemetry/api@1.9.1)
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.32.1(supports-color@7.2.0)(zod@4.6.7)
-      '@modelcontextprotocol/server': 2.5.0
+      '@modelcontextprotocol/server': 2.6.0
 
   '@posthog/types@1.429.0': {}
 
@@ -10389,10 +10386,6 @@ snapshots:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
 
-  get-tsconfig@4.14.3:
-    dependencies:
-      resolve-pkg-maps: 1.0.0
-
   get-tsconfig@4.14.7:
     dependencies:
       resolve-pkg-maps: 1.0.0
@@ -11512,7 +11505,7 @@ snapshots:
       '@babel/plugin-transform-typescript': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))(supports-color@7.2.0)
       '@dotenvx/dotenvx': 1.75.1
-      '@modelcontextprotocol/server': 2.5.0
+      '@modelcontextprotocol/server': 2.6.0
       '@shadcn/registry': 0.3.1(supports-color@7.2.0)
       '@types/validate-npm-package-name': 4.0.2
       browserslist: 4.29.3
