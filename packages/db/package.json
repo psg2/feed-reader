@@ -29,6 +29,6 @@
 		"dotenv-cli": "^11.1.0",
 		"drizzle-kit": "^0.31.11",
 		"tsx": "^4.23.16",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	}
 }
